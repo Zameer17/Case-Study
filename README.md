@@ -53,8 +53,8 @@ feature_engineering  →  model_building  →  evaluation
 
 | 📂 Case Study | 🛠️ Tools | 🔍 Focus Area |
 |:---|:---:|:---|
-| [**🛒 Flipkart Sales & Product Analysis**](./Flipkart-Case-Study) | `SQL` `MySQL` `RDBMS` `Python` `Pandas` | Relational database design, product & sales analysis using structured SQL queries on Flipkart-style data |
-| [**📱 iPhone Price Predictor — Predicting iPhone 17 Cost**](./iPhone-Price-Prediction) | `Python` `Scikit-Learn` `ML` `Pandas` `Matplotlib` | Historical iPhone pricing trends analysed using ML regression to predict the expected cost of iPhone 17 |
+| [**🛒 Flipkart Sales & Product Analysis**] | `SQL` `MySQL` `RDBMS` `Python` `Pandas` | Relational database design, product & sales analysis using structured SQL queries on Flipkart-style data |
+| [**📱 iPhone Price Predictor — Predicting iPhone 17 Cost**] | `Python` `Scikit-Learn` `ML` `Pandas` `Matplotlib` | Historical iPhone pricing trends analysed using ML regression to predict the expected cost of iPhone 17 |
 </div>
 
 > 💡 *This repo grows with every new case study — check back regularly!*
